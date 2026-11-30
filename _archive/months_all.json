@@ -22,13 +22,13 @@
   "expected_days": 30,
   "days_count": 4,
   "status": "running",
-  "retail_t": 851.05,
-  "diesel_t": 565.17,
-  "gas_t": 285.89,
-  "xiao_t": 235.32,
-  "full_t": 1086.37,
-  "amt": 8327751.41,
-  "wan": 743.929,
-  "stamp": "2026-11-29T03:30:57"
+  "retail_t": 1119.19,
+  "diesel_t": 736.51,
+  "gas_t": 382.69,
+  "xiao_t": 357.27,
+  "full_t": 1476.46,
+  "amt": 10929518.62,
+  "wan": 976.486,
+  "stamp": "2026-11-30T00:30:51"
  }
 }
