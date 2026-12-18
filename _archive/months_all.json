@@ -20,15 +20,15 @@
   "start": "2026-11-26",
   "end": "2026-12-25",
   "expected_days": 30,
-  "days_count": 23,
+  "days_count": 22,
   "status": "running",
   "retail_t": 5539.56,
   "diesel_t": 3604.72,
   "gas_t": 1934.89,
   "xiao_t": 873.93,
   "full_t": 6413.49,
-  "amt": 53359044.21,
+  "amt": 53359055.1,
   "wan": 4787.782,
-  "stamp": "2026-12-18T00:30:46"
+  "stamp": "2026-12-18T03:31:51"
  }
 }
